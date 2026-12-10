@@ -157,16 +157,21 @@ Credit-Risk-Analysis/
 
 After adding screenshots to the `Screenshots` folder, you can display them here:
 
-```markdown
+
 ### Loan Overview
-![Loan Overview](Screenshots/Loan_Overview.png)
+
+<img width="1197" height="679" alt="Page_1" src="https://github.com/user-attachments/assets/f7fac0c2-0364-46ac-a671-410d98759752" />
 
 ### Credit Risk Analysis
-![Credit Risk Analysis](Screenshots/Credit_Risk_Analysis.png)
+
+<img width="1203" height="676" alt="Page_2" src="https://github.com/user-attachments/assets/fc1903d1-14be-40b9-b47b-ca0fd113603e" />
+
 
 ### Applicants & Loan Analysis
-![Applicants & Loan Analysis](Screenshots/Applicants_Loan_Analysis.png)
-```
+
+<img width="1199" height="678" alt="Page_3" src="https://github.com/user-attachments/assets/0dddcd4f-6b1d-420b-9ee2-754270bfad23" />
+
+
 
 ## Skills Demonstrated
 
